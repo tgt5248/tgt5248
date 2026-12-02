@@ -8,19 +8,15 @@
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Ftgt5248%2Fhit-counter&count_bg=%23007EC6&title_bg=%23555555&icon=angellist.svg&icon_color=%23FFFFFF&title=Number+of+visitors&edge_flat=false)](https://hits.seeyoufarm.com)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-544%20hrs%2017%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2034%20mins-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-197.14%20thousand%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-198.16%20thousand%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
 
 **저는 아침형 인간이에요. 🐤** 
 
 ```text
-🌞 아침                     8 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
-🌆 낮　                     135 commits         ███████████████░░░░░░░░░░   58.19 % 
-🌃 저녁                     49 commits          █████░░░░░░░░░░░░░░░░░░░░   21.12 % 
-🌙 밤　                     40 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.24 % 
+🌞 아침                     8 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.40 % 
+🌆 낮　                     138 commits         ███████████████░░░░░░░░░░   58.72 % 
+🌃 저녁                     49 commits          █████░░░░░░░░░░░░░░░░░░░░   20.85 % 
+🌙 밤　                     40 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.02 % 
 ```
 
 
@@ -58,7 +54,7 @@ HTML                     2 repos             ███░░░░░░░░�
 
 
 
- Last Updated on 01/11/2026 03:40:11 UTC
+ Last Updated on 02/12/2026 22:59:25 UTC
 <!--END_SECTION:waka-->
  
 <!--
