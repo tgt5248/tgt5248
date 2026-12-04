@@ -12,15 +12,15 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2034%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-198.16%20thousand%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-198.49%20thousand%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
 
 **저는 아침형 인간이에요. 🐤** 
 
 ```text
-🌞 아침                     8 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.40 % 
-🌆 낮　                     138 commits         ███████████████░░░░░░░░░░   58.72 % 
-🌃 저녁                     49 commits          █████░░░░░░░░░░░░░░░░░░░░   20.85 % 
-🌙 밤　                     40 commits          ████░░░░░░░░░░░░░░░░░░░░░   17.02 % 
+🌞 아침                     8 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
+🌆 낮　                     138 commits         ██████████████░░░░░░░░░░░   57.02 % 
+🌃 저녁                     56 commits          ██████░░░░░░░░░░░░░░░░░░░   23.14 % 
+🌙 밤　                     40 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
 ```
 
 
@@ -45,20 +45,20 @@
 No AI Coding Activity Tracked This Week
 ```
 
-**저는 주로 TypeScript 언어를 사용해요.** 
+**저는 주로 Python 언어를 사용해요.** 
 
 ```text
-TypeScript               3 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-JavaScript               3 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-Python                   3 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-Dart                     2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-HTML                     2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
+Python                   4 repos             ██████░░░░░░░░░░░░░░░░░░░   22.22 % 
+TypeScript               3 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
+JavaScript               3 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
+Dart                     2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+HTML                     2 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
 ```
 
 
 
 
- Last Updated on 03/12/2026 23:06:33 UTC
+ Last Updated on 04/12/2026 12:21:14 UTC
 <!--END_SECTION:waka-->
  
 <!--
