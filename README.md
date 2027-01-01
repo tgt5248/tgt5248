@@ -12,15 +12,15 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2034%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-3.91%20million%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%EC%A0%80%EB%8A%94%20%EC%97%AC%ED%83%9C%EA%B9%8C%EC%A7%80%20-10.83%20million%20%EC%A4%84%EC%9D%98%20%EC%BD%94%EB%93%9C%EB%A5%BC%20%EC%9E%91%EC%84%B1%ED%96%88%EC%96%B4%EC%9A%94.-blue?style=flat)
 
 **저는 아침형 인간이에요. 🐤** 
 
 ```text
-🌞 아침                     117 commits         ██████░░░░░░░░░░░░░░░░░░░   23.31 % 
-🌆 낮　                     269 commits         █████████████░░░░░░░░░░░░   53.59 % 
-🌃 저녁                     59 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.75 % 
-🌙 밤　                     57 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.35 % 
+🌞 아침                     540 commits         ███████░░░░░░░░░░░░░░░░░░   26.87 % 
+🌆 낮　                     882 commits         ███████████░░░░░░░░░░░░░░   43.88 % 
+🌃 저녁                     302 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.02 % 
+🌙 밤　                     286 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
 ```
 
 
@@ -58,7 +58,7 @@ Dart                     2 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 04:37:47 UTC
+ Last Updated on 01/01/2027 04:53:30 UTC
 <!--END_SECTION:waka-->
  
 <!--
